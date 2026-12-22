@@ -16,6 +16,26 @@
 
 ---
 
+## 📝 PR 올리는 법
+
+- 자기 이름 브랜치에서 작업하고, `main`으로 PR을 올립니다. (예: `sohui` → `main`)
+- 파일은 `WeekNN/이름.md` 한 개입니다. (예: `Week01/소희.md`)
+- PR 제목은 `[WeekNN] 이름`으로 씁니다. (예: `[Week01] 최소희`)
+- PR 본문은 템플릿이 자동으로 채워지니 빈칸만 채웁니다.
+- 제출 여부는 PR에 들어 있는 `WeekNN/이름.md` 파일로 확인합니다. 파일 이름의 `이름`은 매주 같게 씁니다.
+
+```bash
+git checkout -b sohui          # 처음 한 번만
+git pull origin main           # 매주 시작할 때
+# Week01/소희.md 작성
+git add Week01/소희.md
+git commit -m "[Week01] 최소희"
+git push origin sohui
+# GitHub에서 sohui → main 으로 PR 생성
+```
+
+---
+
 ## 📅 커리큘럼 일정
 
 > **진행 기간**: 2027.01.07 ~ 2027.03.04

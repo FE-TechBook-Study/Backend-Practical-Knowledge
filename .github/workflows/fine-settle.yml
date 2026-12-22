@@ -1,0 +1,30 @@
+name: 보증금 정산
+
+# 책이 끝났을 때 Actions 탭에서 직접 실행해요.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  settle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 정산표 만들기
+        run: node scripts/check-fines.mjs --settle
+
+      - name: 정산표 커밋
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add SETTLEMENT.md
+          git diff --cached --quiet && { echo "변경 없음"; exit 0; }
+          git commit -m "chore: 보증금 정산표 생성"
+          git push

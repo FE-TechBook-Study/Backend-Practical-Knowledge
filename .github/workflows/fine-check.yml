@@ -1,0 +1,38 @@
+name: 벌금 집계
+
+on:
+  schedule:
+    # 매주 목요일 11:05 UTC = 목요일 20:05 KST (마감 직후)
+    - cron: '5 11 * * 4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 미제출자 확인 후 FINES.md 갱신
+        run: node scripts/check-fines.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: 변경 사항 커밋
+        run: |
+          if git diff --quiet -- FINES.md; then
+            echo "변경 없음"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add FINES.md
+          git commit -m "chore: 벌금 집계 업데이트"
+          git push

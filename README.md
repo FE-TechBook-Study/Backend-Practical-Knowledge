@@ -45,15 +45,15 @@ git push origin sohui
 
 | **주차** | **주제** | **발표자** | **내용** | **날짜** |
 | --- | --- | --- | --- | --- |
-| 1주차 | 들어가며 / 느려진 서비스, 어디부터 봐야 할까 | | 1, 2장 | 01/07 (목) |
-| 2주차 | 성능을 좌우하는 DB 설계와 쿼리 | | 3장 | 01/14 (목) |
-| 3주차 | 외부 연동이 문제일 때 살펴봐야 할 것들 | | 4장 | 01/21 (목) |
-| 4주차 | 비동기 연동, 언제 어떻게 써야 할까 | | 5장 | 01/28 (목) |
-| 5주차 | 동시성, 데이터가 꼬이기 전에 잡아야 한다 | | 6장 | 02/04 (목) |
-| 6주차 | IO 병목, 어떻게 해결하지 | | 7장 | 02/11 (목) |
-| 7주차 | 실무에서 꼭 필요한 보안 지식 | | 8장 | 02/18 (목) |
-| 8주차 | 서버 지식 / 네트워크 기초 | | 9, 10장 | 02/25 (목) |
-| 9주차 | 자주 쓰는 서버 구조와 설계 패턴 + 회고 | | 11장, 부록 A~C | 03/04 (목) |
+| 1주차 | 들어가며 / 느려진 서비스, 어디부터 봐야 할까 | 최소희 | 1, 2장 | 01/07 (목) |
+| 2주차 | 성능을 좌우하는 DB 설계와 쿼리 | 강병국 | 3장 | 01/14 (목) |
+| 3주차 | 외부 연동이 문제일 때 살펴봐야 할 것들 | 남궁선아 | 4장 | 01/21 (목) |
+| 4주차 | 비동기 연동, 언제 어떻게 써야 할까 | 김민지 | 5장 | 01/28 (목) |
+| 5주차 | 동시성, 데이터가 꼬이기 전에 잡아야 한다 | 김다은 | 6장 | 02/04 (목) |
+| 6주차 | IO 병목, 어떻게 해결하지 | 강병국 | 7장 | 02/11 (목) |
+| 7주차 | 실무에서 꼭 필요한 보안 지식 | 남궁선아 | 8장 | 02/18 (목) |
+| 8주차 | 서버 지식 / 네트워크 기초 | 김민지 (9장), 김다은 (10장) | 9, 10장 | 02/25 (목) |
+| 9주차 | 자주 쓰는 서버 구조와 설계 패턴 + 회고 | 최소희 | 11장, 부록 A~C | 03/04 (목) |
 
 ---
 
@@ -79,6 +79,32 @@ git push origin sohui
 
 ## 🧑‍💻 스터디원
 
-| | | | | |
-| --- | --- | --- | --- | --- |
-| | | | | |
+<table>
+<tr height="120px">
+<td align="center">
+<a href="https://github.com/huisso97"><img height="100px" width="100px" src="https://github.com/huisso97.png"/></a>
+<br />
+<a href="https://github.com/huisso97">최소희</a>
+</td>
+<td align="center">
+<a href="https://github.com/kang-byeongguk"><img height="100px" width="100px" src="https://github.com/kang-byeongguk.png"/></a>
+<br />
+<a href="https://github.com/kang-byeongguk">강병국</a>
+</td>
+<td align="center">
+<a href="https://github.com/whewchews"><img height="100px" width="100px" src="https://github.com/whewchews.png"/></a>
+<br />
+<a href="https://github.com/whewchews">남궁선아</a>
+</td>
+<td align="center">
+<a href="https://github.com/minjidev"><img height="100px" width="100px" src="https://github.com/minjidev.png"/></a>
+<br />
+<a href="https://github.com/minjidev">김민지</a>
+</td>
+<td align="center">
+<a href="https://github.com/dani1552"><img height="100px" width="100px" src="https://github.com/dani1552.png"/></a>
+<br />
+<a href="https://github.com/dani1552">김다은</a>
+</td>
+</tr>
+</table>
